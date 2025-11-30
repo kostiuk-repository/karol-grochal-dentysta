@@ -1,0 +1,21 @@
+# robots.txt for karol-grochal-dentysta.pl
+
+User-agent: *
+Allow: /
+
+# Disallow admin areas (if any)
+# Disallow: /admin/
+
+# Sitemap location
+Sitemap: https://www.karol-grochal-dentysta.pl/sitemap.xml
+
+# Crawl-delay for specific bots (optional)
+# User-agent: Googlebot
+# Crawl-delay: 0
+
+# Block bad bots (optional)
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10

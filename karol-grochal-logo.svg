@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <!-- Tooth icon -->
+  <g id="tooth-icon" transform="translate(400, 100)">
+    <!-- Main tooth body outline -->
+    <path d="M -60,-80 
+             C -70,-80 -80,-70 -80,-55
+             C -80,-45 -75,-35 -75,-25
+             L -75,20
+             C -75,35 -70,50 -60,60
+             C -55,65 -50,68 -45,68
+             C -42,68 -40,66 -40,63
+             L -40,25
+             C -40,15 -35,10 -30,5
+             C -28,3 -25,2 -22,2
+             C -18,2 -15,4 -12,7
+             C -8,11 -5,16 -5,22
+             L -5,63
+             C -5,66 -3,68 0,68
+             C 3,68 5,66 5,63
+             L 5,22
+             C 5,16 8,11 12,7
+             C 15,4 18,2 22,2
+             C 25,2 28,3 30,5
+             C 35,10 40,15 40,25
+             L 40,63
+             C 40,66 42,68 45,68
+             C 50,68 55,65 60,60
+             C 70,50 75,35 75,20
+             L 75,-25
+             C 75,-35 80,-45 80,-55
+             C 80,-70 70,-80 60,-80
+             C 50,-80 42,-75 35,-68
+             C 28,-61 22,-52 15,-42
+             C 10,-35 5,-28 0,-23
+             C -5,-28 -10,-35 -15,-42
+             C -22,-52 -28,-61 -35,-68
+             C -42,-75 -50,-80 -60,-80 Z"
+          fill="none" 
+          stroke="#1a2b4a" 
+          stroke-width="12" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+    
+    <!-- Inner tooth details -->
+    <path d="M -55,-70
+             C -60,-68 -65,-62 -65,-50
+             C -65,-42 -62,-35 -62,-28
+             L -62,15
+             C -62,27 -58,38 -50,46"
+          fill="none" 
+          stroke="#1a2b4a" 
+          stroke-width="10" 
+          stroke-linecap="round" 
+          opacity="0.5"/>
+    
+    <path d="M 55,-70
+             C 60,-68 65,-62 65,-50
+             C 65,-42 62,-35 62,-28
+             L 62,15
+             C 62,27 58,38 50,46"
+          fill="none" 
+          stroke="#1a2b4a" 
+          stroke-width="10" 
+          stroke-linecap="round" 
+          opacity="0.5"/>
+  </g>
+  
+  <!-- Text: DR. KAROL GROCHAL -->
+  <text x="400" y="280" 
+        font-family="Arial, Helvetica, sans-serif" 
+        font-size="72" 
+        font-weight="700"
+        fill="#1a2b4a" 
+        text-anchor="middle"
+        letter-spacing="8">DR. KAROL GROCHAL</text>
+  
+  <!-- Text: DENTIST -->
+  <text x="400" y="350" 
+        font-family="Arial, Helvetica, sans-serif" 
+        font-size="52" 
+        font-weight="400"
+        fill="#1a2b4a" 
+        text-anchor="middle"
+        letter-spacing="18">DENTIST</text>
+</svg>
